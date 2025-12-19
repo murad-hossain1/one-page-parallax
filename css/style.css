@@ -1,0 +1,359 @@
+/*-----------------------------------------------------------------------------------
+	COLORS:
+	
+	default font color			#666666
+	light font color				#999999
+	dark font color				#262626
+	
+	body background				#fafafa
+		
+	main color						#4da5f5
+
+
+/*-----------------------------------------------------------------------------------
+
+	0.	RESET & CLEARFIX
+	1.	BASICS (body, headers, links, etc)
+	2. 	GENERAL ELEMENTS
+	3.	HEADER
+	4.  FOOTER
+	6.  NAVIGATION & MENU
+	7.  PAGE TITLE
+	8.  SLIDER
+	9.  MAIN
+	10. MAP
+	11. BLOG
+	12. PORTFOLIO
+	13. VIEWS / LIKES
+	14. FILTER
+	15. PAGINATION
+	16. COMMENTS
+	17. LEAVE COMMENT
+	18. COLUMNS GRID
+	19. ICONBOX
+	20. ELEMENTS / SHORTCODES
+	21. WIDGETS
+	22. IMG OVERLAY
+	23. NOT FOUND
+	23. SCROLLBAR
+	
+	-----------------------------------------------------------------------------------*/
+
+
+
+/*---------------------------------------------- 
+0. RESET & CLEARFIX
+------------------------------------------------*/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, font, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+	font-size: 100%; }
+	
+	ol, ul  { list-style: none; }
+
+	:focus  { outline: 0; }
+
+	/* deleting the default appearence for form elements */
+	input[type=text], input[type=password], input[type=submit], textarea, select { -moz-appearance: none; -webkit-appearance: none; }
+
+	.clearfix:after { content: ""; display: block; clear: both; visibility: hidden; font-size: 0;  height: 0; }
+	.clearfix { *display: inline-block; height: 1%; }
+	.clear { clear: both; display: block; font-size: 0;	height: 0; line-height: 0; width:100%; }
+
+	/* HTML5 display definitions */
+	article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section, dialog { display: block; }
+	audio, canvas, video { display: inline-block; *display: inline; *zoom: 1; }
+	audio:not([controls]) { display: none; }
+	[hidden] { display: none; visibility: hidden; }
+
+
+
+/*---------------------------------------------- 
+1. BASICS
+------------------------------------------------*/
+html {
+	height: 100%;
+	font-size: 100%;
+	/*overflow-y: scroll; /* Force a scrollbar in non-IE */
+	/*overflow-x: hidden;*/
+	-webkit-text-size-adjust: 100%; /* Prevent iOS text size adjust on orientation change without disabling user zoom */
+	-ms-text-size-adjust: 100%;
+	position: relative;
+}
+
+body {
+	font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+	font-weight: 300;
+	font-size:14px; 
+	line-height: 22px;
+	color:#666666; 
+	text-align: left; 
+	position: relative;
+	background: #fafafa;
+	height: 100%;
+}
+::selection { background:#ffe49c; color:#262626; }
+::-moz-selection { background:#ffe49c; color:#262626; }
+::-webkit-selection { background:#ffe49c; color:#262626; }
+
+
+
+
+/* Headings
+---------------------------------------- */
+h1, h2, h3, h4, h5, h6 {
+	font-family: 'Raleway'; 
+	font-weight: 400;
+	color: #262626;
+}
+.text-light h1, .text-light h2, .text-light h3, .text-light h4, .text-light h5, .text-light h6 { color: #ffffff; }
+
+h1 { font-size: 100px; line-height: 130px; }
+h2 { font-size: 40px; line-height: 60px; }
+h3 { font-size: 32px; line-height: 48px; }
+h4 { font-size: 22px; line-height: 34px; }
+h5 { font-size: 18px; line-height: 26px; }
+h6 { font-size: 16px; line-height: 22px; }
+
+h1 b, h2 b, h3 b, h4 b, h5 b, h6 b, h1 strong, h2 strong, h3 strong, h4 strong, h5 strong, h6 strong { font-weight: 600; }
+
+/* Headers Spacing */
+div h1, div h2, div h3, div h4, div h5, div h6 { margin-bottom: 8px; }
+div h1:first-child, div h2:first-child, div h3:first-child, div h4:first-child, div h5:first-child, div h6:first-child { margin-top: 0px; }
+
+.subtitle { margin-top: 5px; font-weight: 300; color: #666666; letter-spacing: 0.04em; }
+.text-light .subtitle { opacity: 0.9; filter: alpha(opacity=90);	-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=90)"; }
+
+/* Headers for section titles */
+.section-title { 
+	text-align: center;
+	margin-top: -10px;				/* fix for line-height spacing*/
+	margin-bottom: 16px;
+}
+
+.section-title h2 { 
+	text-transform: uppercase;
+	letter-spacing: -0.05em;
+	font-weight: 900;  
+}
+
+.widget-title {
+	text-transform: uppercase;
+}
+
+
+
+
+
+/* Links
+---------------------------------------- */
+a {
+	text-decoration: none;
+	color: #262626;
+	text-transform: capitalize;
+	cursor: pointer;
+	-webkit-tap-highlight-color:rgba(0,0,0,0.0);
+	transition: all 200ms linear;
+}
+
+a img {
+	transition: all 200ms linear;
+	display: block;
+	margin: 0 auto;
+	width: 190px;
+}
+
+a:hover {
+	color: #4da5f5;
+}	
+
+a:hover img {
+	opacity: 0.7; 
+	filter: alpha(opacity=7); 
+	-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+}	
+
+
+
+
+/* Embedded content
+---------------------------------------- */
+img, object, video {
+	max-width: 100%; 
+	height: auto;
+	display: inline-block;
+	margin:0;
+	vertical-align:top;
+}
+
+img {
+	width: auto;
+	max-width: 100%; 
+	border: 0;
+	-ms-interpolation-mode: bicubic;
+}
+
+
+/* Others
+---------------------------------------- */
+p { 
+	margin-top: 20px; 
+}
+div p:first-child {  margin-top: 0px;  }	
+
+strong, b, dt {
+	font-weight: 600;
+}
+
+i, dfn, em {
+	font-style: italic;
+}
+
+strong i, b i, dt i, strong em, b em, dt em {
+	font-style: italic;
+	font-weight: bold;
+}
+
+
+/*---------------------------------------------- 
+2. GENERAL ELEMENTS
+------------------------------------------------*/
+#page-content {
+	overflow: hidden;
+	margin: 0;
+	min-width: 1100px;
+	position: relative;
+}
+
+.wrapper {
+	width: 800px;
+	margin: 0 auto;
+}
+.bottom-sec {
+	width: 1100px;
+	margin: 0 auto;
+}	
+.align-center {
+	text-align: center;
+}
+
+
+
+
+/*---------------------------------------------- 
+4. FOOTER
+------------------------------------------------*/
+footer {
+	/* background: #262626; */
+	padding: 5px 0;
+}
+
+.footer-logo img {
+	height: 60px;
+}
+
+
+footer .copyright {
+	font-size: 13px;
+	color: #666666;
+}
+
+
+
+/*---------------------------------------------- 
+10. SECTION
+------------------------------------------------*/
+section { }
+
+.section-inner { padding-top: 15px; }
+.no-padding .section-inner {	padding-top: 0px; }
+
+.horizontalsection .horizontalinner {
+	padding: 100px 0;
+}
+
+
+
+
+/*---------------------------------------------- 
+19. COLUMNS GRID
+------------------------------------------------*/
+.column-section { margin-top: 20px; }
+div .column-section:first-child { margin-top: 0px; }
+
+.column { 
+	float: left; 
+	margin-bottom: 20px;
+	min-height: 1px;
+}
+
+.one-full { width: 100%; float: none; margin-right: 0; }
+.one-half  { width: 50%; }
+.one-third { width: 33.33%; }
+.two-third { width: 720px; }
+.one-fourth { width: 245px; }
+.two-fourth { width: 530px; }
+.three-fourth { width: 815px; }
+.one-fifth { width: 188px; }
+.two-fifth { width: 416px; }
+.three-fifth { width: 644px; }
+.four-fifth { width: 872px; }
+
+.main-content .one-half  { width: 350px; }
+.main-content .one-third { width: 220px; }
+.main-content .two-third { width: 480px; }
+.main-content .one-fourth { width: 155px; }
+.main-content .two-fourth { width: 350px; }
+.main-content .three-fourth { width: 545px; }
+.main-content .one-fifth { width: 116px; }
+.main-content .two-fifth { width: 272px; }
+.main-content .three-fifth { width: 428px; }
+.main-content .four-fifth { width: 584px; }
+
+aside .column { width: 100% !important; float: none !important; margin-right: 0 !important; }
+
+.last-col { margin-right: 0px !important; }
+
+
+
+
+
+/*	seperator
+------------------------------------------------*/
+.seperator {
+	width: 100%;
+	height: 5px;
+	line-height: 0px;
+	padding: 8px 0;
+	text-align: center;
+}
+
+.section-title .seperator { padding: 3px 0;  }
+
+.seperator span {
+	height: 1px;
+	background: #00a8de;
+	display: inline-block;
+	width: 100px;
+	opacity: 0.55; 
+	filter: alpha(opacity=15);
+	-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=15)";
+}
+.text-light .seperator span { background: #ffffff; opacity: 0.2; filter: alpha(opacity=20);-ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=20)"; }
+
+.seperator.size-full span { width: 100%; }
+.seperator.size-medium span { width: 220px; }
+.seperator.size-small span { width: 100px; }
+.seperator.size-mini span { width: 40px; }
+
+.seperator.height-small span { height: 1px; }
